@@ -1,79 +1,88 @@
-<div align="center">
-
-  <!-- Typing SVG Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&multiline=true&width=650&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Elyas+Forghani;Frontend+Developer+%26+Creative+UI+Architect;Bridging+Design%2C+Motion+%26+Clean+Engineering" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <strong>Crafting pixel-perfect, high-performance & fluid interactive web experiences.</strong>
-  </p>
-
-
-
-
+<!-- Header Banner -->
 <p align="center">
-  <a href="https://www.instagram.com/elyasforghani.dev"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/elyas-forghani-b4746b263/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:elyasfgidev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=180&section=header&text=Elyas%20Forghani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Developer%20%7C%20Creative%20UI%20%26%20Motion%20Architect&descAlignY=60&descSize=16&animation=fadeIn" alt="Elyas Forghani Banner" />
+</p>
+
+<!-- Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Elyas+Forghani;Building+Fluid+Web+%26+Cross-Platform+Experiences;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+GSAP+%E2%80%A2+Framer+Motion+%E2%80%A2+Prisma" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Socials & Profile Views -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/elyas-forghani-b4746b263/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/elyasforghani.dev">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:elyasfgidev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Elyasforghani&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 ### 💫 About Me
 
-I am a passionate frontend developer dedicated to crafting highly interactive, pixel-perfect web experiences. My journey into tech is built on a foundation of diverse professional experiences—ranging from military service and chemical engineering to English instruction and video wall operations—which have equipped me with exceptional problem-solving skills, discipline, and a meticulous eye for detail. I specialize in building responsive, modern user interfaces that merge beautiful design with robust performance. Whether I am architecting a complex component layout or animating a user journey, my goal is always to bring static concepts to life through smooth interactions and intuitive user flows.
+I'm a frontend-focused **full-stack & cross-platform developer** dedicated to crafting interactive, high-performance digital products. My path into software engineering is shaped by a diverse background—spanning military service, chemical engineering, English instruction, and video wall operations—which built the discipline, systems thinking, and attention to detail I bring to every interface and backend workflow.
 
-- 🔭 **Currently focusing on:** Advanced UI/UX patterns and building immersive web applications.
-- 🌱 **Deepening my expertise in:** React.js, Next.js, and complex GSAP animations.
-- ⚡ **Goal:** Engineering high-performance, responsive interfaces that delight users.
-- 🎨 **Passion:** Bridging the gap between design and engineering with clean, maintainable code.
+Whether I'm choreographing scroll-driven motion with **GSAP** and **Framer Motion**, architecting type-safe **Next.js + Prisma + PostgreSQL** apps, or shipping mobile experiences with **Capacitor**, my focus is always on turning complex ideas into fast, intuitive products.
+
+- 🔭 **Currently building:** Interactive web applications, full-stack dashboards, and cross-platform mobile apps.
+- 🌱 **Deepening expertise in:** TypeScript architecture, PostgreSQL & Prisma data modeling, Redis caching, and advanced motion design.
+- ⚡ **Core philosophy:** Clean engineering, smooth micro-interactions, and zero compromise on performance.
+- 🎨 **Sweet spot:** Bridging expressive UI design with scalable, maintainable full-stack code.
 
 ---
 
-
----
 ### 🛠️ Tech Stack & Arsenal
 
 <div align="center">
 
-| Domain | Technologies & Frameworks |
+| Category | Technologies & Tools |
 | :--- | :--- |
-| **Core Frontend** | ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| **Styling & UI Systems** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3_Modern-1572B6?style=flat-square&logo=css3&logoColor=white) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Animation & Dynamics** | ![GSAP](https://img.shields.io/badge/GSAP_ScrollTrigger-88CE02?style=flat-square&logo=greensock&logoColor=black) ![Swiper](https://img.shields.io/badge/Swiper.js-6332F6?style=flat-square&logo=swiper&logoColor=white) ![CSS Motion](https://img.shields.io/badge/Keyframe_Animations-FF69B4?style=flat-square&logo=css3&logoColor=white) |
-| **State, APIs & Tooling** | ![REST APIs](https://img.shields.io/badge/REST_APIs-0055FF?style=flat-square&logo=fastapi&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| **Languages & Core** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| **Styling & UI** | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
+| **Motion & Dynamics** | ![GSAP](https://img.shields.io/badge/GSAP_ScrollTrigger-88CE02?style=flat-square&logo=greensock&logoColor=black) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Swiper](https://img.shields.io/badge/Swiper.js-6332F6?style=flat-square&logo=swiper&logoColor=white) ![CSS Motion](https://img.shields.io/badge/CSS_Keyframes-FF69B4?style=flat-square&logo=css3&logoColor=white) |
+| **Backend, Data & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square&logo=fastapi&logoColor=white) |
+| **Mobile & Cross-Platform** | ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) |
+| **Forms & Tooling** | ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 
 </div>
-----
+
+---
+
 ### 🚀 Highlighted Project Showcase
 
 <table>
-  <!-- Row 1 -->
+  <!-- Row 1: Live Production Websites -->
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🌤️ Dynamic Weather Forecast App</h3>
+      <h4 align="center">🎴 GPM Studio</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square" alt="Status Live" />
-        <img src="https://img.shields.io/badge/Type-API_Integration-0284c7?style=flat-square" alt="API Integration" />
+        <img src="https://img.shields.io/badge/Status-Production-22c55e?style=flat-square" alt="Production" />
+        <img src="https://img.shields.io/badge/E--Commerce-ec4899?style=flat-square" alt="E-Commerce" />
       </p>
-      <p>A real-time weather forecasting application featuring live location search, asynchronous weather API consumption, dynamic atmospheric cards, and responsive temperature condition views.</p>
-      <p><b>Tech Stack:</b> <code>JavaScript</code> • <code>Weather API</code> • <code>Async/Await</code> • <code>Vercel</code></p>
+      <p>Specialty online storefront for collectible trading cards, gaming stickers, anime &amp; video game posters, and room decor with a fast, visual-first browsing experience.</p>
+      <p><b>Stack:</b> <code>Next.js</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>Full-Stack</code></p>
       <p align="center">
-        <a href="https://github.com/Elyasforghani/Weather"><b>💻 Source Code</b></a> | 
-        <a href="https://weather-elyasfgi.vercel.app/"><b>🌐 Live Demo</b></a>
+        <a href="https://gpm-studio.com"><img src="https://img.shields.io/badge/Visit_Live_Site-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit GPM Studio" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🏨 Hotel Abbasi Showcase</h3>
+      <h4 align="center">🏡 Bayt Mousavi</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" alt="Status Completed" />
-        <img src="https://img.shields.io/badge/Type-Commercial_UI-8b5cf6?style=flat-square" alt="Commercial UI" />
+        <img src="https://img.shields.io/badge/Status-Production-22c55e?style=flat-square" alt="Production" />
+        <img src="https://img.shields.io/badge/Hospitality_Platform-0ea5e9?style=flat-square" alt="Hospitality Platform" />
       </p>
-      <p>A responsive luxury hospitality portal with custom navigation architecture, fluid interactive sliders, and optimized visual storytelling.</p>
-      <p><b>Tech Stack:</b> <code>HTML5</code> • <code>Tailwind CSS</code> • <code>JavaScript</code> • <code>Swiper.js</code></p>
+      <p>Accommodation &amp; direct-booking platform for furnished apartments and private stays in Tehran, featuring property showcases, visitor travel guides, and instant booking flows.</p>
+      <p><b>Stack:</b> <code>Next.js</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>SEO</code></p>
       <p align="center">
-        <a href="https://github.com/Elyasforghani/hotelabbasi-tailwindproject"><b>💻 Source Code</b></a>
+        <a href="https://baytmousavi.com"><img src="https://img.shields.io/badge/Visit_Live_Site-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit Bayt Mousavi" /></a>
       </p>
     </td>
   </tr>
@@ -81,28 +90,28 @@ I am a passionate frontend developer dedicated to crafting highly interactive, p
   <!-- Row 2 -->
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">👥 Next.js User Management v2</h3>
+      <h4 align="center">🌤️ Dynamic Weather Forecast App</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" alt="Status Active" />
-        <img src="https://img.shields.io/badge/Type-Dashboard_App-0070f3?style=flat-square" alt="Dashboard App" />
+        <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" />
+        <img src="https://img.shields.io/badge/API_Integration-0284c7?style=flat-square" alt="API Integration" />
       </p>
-      <p>A user management dashboard built with Next.js featuring complete CRUD workflows, validation with React Hook Form, modal states, and clean data tables.</p>
-      <p><b>Tech Stack:</b> <code>Next.js</code> • <code>React Hook Form</code> • <code>Tailwind CSS</code> • <code>CRUD State</code></p>
+      <p>Real-time weather forecasting app featuring live location search, asynchronous API consumption, dynamic atmospheric cards, and responsive condition views.</p>
+      <p><b>Stack:</b> <code>JavaScript</code> • <code>Weather API</code> • <code>Async/Await</code> • <code>Vercel</code></p>
       <p align="center">
-        <a href="https://github.com/Elyasforghani/user-m-v2-reacthookform"><b>💻 Source Code</b></a>
+        <a href="https://weather-elyasfgi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Elyasforghani/Weather"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🎲 Interactive Dice Game</h3>
+      <h4 align="center">🏨 Hotel Abbasi Showcase</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square" alt="Status Live" />
-        <img src="https://img.shields.io/badge/Type-Interactive_Game-f97316?style=flat-square" alt="Interactive Game" />
+        <img src="https://img.shields.io/badge/Status-Completed-22c55e?style=flat-square" alt="Completed" />
+        <img src="https://img.shields.io/badge/Commercial_UI-8b5cf6?style=flat-square" alt="Commercial UI" />
       </p>
-      <p>A dynamic two-player web game with randomized turn logic, real-time score accumulation, dynamic DOM updates, and fluid keyframe animations.</p>
-      <p><b>Tech Stack:</b> <code>JavaScript ES6+</code> • <code>DOM Manipulation</code> • <code>CSS Keyframes</code></p>
+      <p>Responsive luxury hospitality portal built with custom navigation architecture, fluid interactive carousels, and refined visual storytelling.</p>
+      <p><b>Stack:</b> <code>HTML5</code> • <code>Tailwind CSS</code> • <code>JavaScript</code> • <code>Swiper.js</code></p>
       <p align="center">
-        <a href="https://github.com/elyasforghani/dice-game"><b>💻 Source Code</b></a> | 
-        <a href="https://elyasforghani.github.io/dice-game/"><b>🌐 Live Demo</b></a>
+        <a href="https://github.com/Elyasforghani/hotelabbasi-tailwindproject"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
   </tr>
@@ -110,28 +119,57 @@ I am a passionate frontend developer dedicated to crafting highly interactive, p
   <!-- Row 3 -->
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🔐 Real-Time Password Strength Engine</h3>
+      <h4 align="center">👥 Next.js User Management v2</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Live-success?style=flat-square" alt="Status Live" />
-        <img src="https://img.shields.io/badge/Type-Security_Tool-ef4444?style=flat-square" alt="Security Tool" />
+        <img src="https://img.shields.io/badge/Status-Active-22c55e?style=flat-square" alt="Active" />
+        <img src="https://img.shields.io/badge/Dashboard_App-0070f3?style=flat-square" alt="Dashboard App" />
       </p>
-      <p>A utility application providing immediate regex-driven complexity evaluation and visual entropy feedback with dynamic UI transitions as the user types.</p>
-      <p><b>Tech Stack:</b> <code>JavaScript</code> • <code>Regex Engine</code> • <code>Dynamic UI Feedback</code></p>
+      <p>User management dashboard built with Next.js featuring complete CRUD workflows, React Hook Form validation, modal states, and structured data tables.</p>
+      <p><b>Stack:</b> <code>Next.js</code> • <code>React Hook Form</code> • <code>Tailwind CSS</code> • <code>CRUD</code></p>
       <p align="center">
-        <a href="https://github.com/Elyasforghani/password-strength-check"><b>💻 Source Code</b></a> | 
-        <a href="https://elyasforghani.github.io/password-strength-check/"><b>🌐 Live Demo</b></a>
+        <a href="https://github.com/Elyasforghani/user-m-v2-reacthookform"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">⚡ Modern Creative Portfolio</h3>
+      <h4 align="center">🎲 Interactive Dice Game</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-In_Progress-eab308?style=flat-square" alt="Status In Progress" />
-        <img src="https://img.shields.io/badge/Type-Next.js_App-10b981?style=flat-square" alt="Next.js App" />
+        <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" />
+        <img src="https://img.shields.io/badge/Interactive_Game-f97316?style=flat-square" alt="Interactive Game" />
       </p>
-      <p>An interactive portfolio website featuring dark-mode aesthetics, custom magnetic cursors, and full GSAP ScrollTrigger timeline orchestration.</p>
-      <p><b>Tech Stack:</b> <code>Next.js 16</code> • <code>TailwindCSS</code> • <code>GSAP</code> • <code>TypeScript</code></p>
+      <p>Two-player web game with randomized turn logic, real-time score accumulation, responsive DOM updates, and smooth keyframe animations.</p>
+      <p><b>Stack:</b> <code>JavaScript ES6+</code> • <code>DOM Manipulation</code> • <code>CSS Keyframes</code></p>
       <p align="center">
-        <i>🚀 Launching Soon</i>
+        <a href="https://elyasforghani.github.io/dice-game/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/elyasforghani/dice-game"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
+    </td>
+  </tr>
+
+  <!-- Row 4 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🔐 Real-Time Password Strength Engine</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" />
+        <img src="https://img.shields.io/badge/Security_Tool-ef4444?style=flat-square" alt="Security Tool" />
+      </p>
+      <p>Utility app providing instant regex-driven complexity evaluation and visual entropy feedback with dynamic UI transitions as the user types.</p>
+      <p><b>Stack:</b> <code>JavaScript</code> • <code>Regex Engine</code> • <code>Dynamic UI Feedback</code></p>
+      <p align="center">
+        <a href="https://elyasforghani.github.io/password-strength-check/"><img src="https://img.shields.io/badge/Live_Demo-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Elyasforghani/password-strength-check"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">⚡ Modern Creative Portfolio</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-In_Progress-eab308?style=flat-square" alt="In Progress" />
+        <img src="https://img.shields.io/badge/Next.js_App-10b981?style=flat-square" alt="Next.js App" />
+      </p>
+      <p>Interactive portfolio featuring dark-mode aesthetics, custom magnetic cursors, and full GSAP ScrollTrigger &amp; Framer Motion choreography.</p>
+      <p><b>Stack:</b> <code>Next.js 16</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>GSAP</code> • <code>Framer Motion</code></p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Launching_Soon-334155?style=flat-square&logo=rocket&logoColor=white" alt="Launching Soon" />
       </p>
     </td>
   </tr>
@@ -139,7 +177,25 @@ I am a passionate frontend developer dedicated to crafting highly interactive, p
 
 ---
 
-### ✍️ Daily Inspiration
+### 🐍 Contribution Activity
+
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Dev Quote" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Elyasforghani/Elyasforghani/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Elyasforghani/Elyasforghani/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Elyasforghani/Elyasforghani/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Elyasforghani&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
+</p>
+
+<!-- Footer Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=100&section=footer" alt="Footer Wave" />
 </p>

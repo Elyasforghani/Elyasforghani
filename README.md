@@ -1,7 +1,8 @@
-<!-- Header Banner -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=180&section=header&text=Elyas%20Forghani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Developer%20%7C%20Creative%20UI%20%26%20Motion%20Architect&descAlignY=60&descSize=16&animation=fadeIn" alt="Elyas Forghani Banner" />
+  <img src="./assets/header.svg" alt="Elyas Forghani Banner" width="100%" />
 </p>
+
 
 <!-- Typing SVG -->
 <p align="center">
@@ -13,7 +14,7 @@
 <!-- Socials & Profile Views -->
 <p align="center">
   <a href="https://www.linkedin.com/in/elyas-forghani-b4746b263/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2ExLjkgMS45IDAgMCAwLTEuOS0xLjljLS43IDAtMS40LjMtMS43IDEtdi0uOWgtMi45djcuMmgyLjl2LTRjMC0uMiAwLS40LjEtLjUuMi0uNC41LS43IDEtLjdhLjggLjggMCAwIDEgLjguOHYzLjVoMi45di0zLjVtLTEwLjd2Ny4yaDIuOVY5aC0yLjl2Ny4ybS0xLjQtMy42YTEuNCAxLjQgMCAxIDAgMi44IDAgMS40IDEuNCAwIDAgMC0yLjgtMHoiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/elyasforghani.dev">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -196,6 +197,7 @@ Whether I'm choreographing scroll-driven motion with **GSAP** and **Framer Motio
 </p>
 
 <!-- Footer Banner -->
+<!-- Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=100&section=footer" alt="Footer Wave" />
+  <img src="./assets/footer.svg" alt="Footer Wave" width="100%" />
 </p>

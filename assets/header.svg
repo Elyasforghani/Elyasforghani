@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        fill: #ffffff;
+        letter-spacing: 0.5px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+        fill: #e0f2fe;
+        letter-spacing: 0.3px;
+      }
+      .wave {
+        animation: drift 8s ease-in-out infinite alternate;
+      }
+      @keyframes drift {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-30px); }
+      }
+    </style>
+  </defs>
+
+  <path fill="url(#bg)" d="M0,0 L1200,0 L1200,150 Q900,205 600,155 T0,160 Z" />
+  <path class="wave" fill="#38bdf8" fill-opacity="0.18" d="M-40,0 L1260,0 L1260,135 Q960,190 620,140 T-40,145 Z" />
+
+  <text x="600" y="82" text-anchor="middle" class="title">Elyas Forghani</text>
+  <text x="600" y="118" text-anchor="middle" class="subtitle">Frontend &amp; Full-Stack Developer  •  Creative UI &amp; Motion Architect</text>
+</svg>
